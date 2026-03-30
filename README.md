@@ -49,7 +49,7 @@ src/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/AmrMagdy00/Booking-website-API.git
+git clone https://github.com/eng-Mahmoud-Khalifa/Booking-website-API-main
 cd Booking-website-API
 ```
 
@@ -184,7 +184,7 @@ This project is private and proprietary.
 **Mahmoud Khalifa**
 
 - GitHub: [@eng-Mahmoud-Khalifa](https://github.com/eng-Mahmoud-Khalifa)
-- Repository: [Booking-website-API](https://github.com/AmrMagdy00/Booking-website-API)
+- Repository: [Booking-website-API](https://github.com/eng-Mahmoud-Khalifa/Booking-website-API-main)
 
 ---
 
